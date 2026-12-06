@@ -237,7 +237,7 @@
       revealCursor: 0,
       totalTime: 0,
       captionAlpha: 0,
-      captionText: opts.captionText || 'loppyuu reaaa💙'
+      captionText: opts.captionText || 'Semangattt Sofia Nuraisyah!'
     };
   }
 
