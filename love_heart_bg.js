@@ -237,7 +237,7 @@
       revealCursor: 0,
       totalTime: 0,
       captionAlpha: 0,
-      captionText: opts.captionText || 'Semangattt Sofia Nuraisyah!'
+      captionText: opts.captionText || 'Isi hati ini dengan kata-kata cinta untukmu (anjai)'
     };
   }
 
